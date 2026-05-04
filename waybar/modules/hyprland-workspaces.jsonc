@@ -1,0 +1,6 @@
+{
+"hyprland/workspaces": {
+  "on-click": "activate",
+  "sort-by-number": true
+}
+  }

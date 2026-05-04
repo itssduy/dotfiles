@@ -1,0 +1,6 @@
+{
+  "custom/arch": {
+    "format": "󰣇",
+    "on-click": "exec wofi --show drun"
+  }
+}
